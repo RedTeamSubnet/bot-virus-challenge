@@ -2,7 +2,7 @@
 
 Bot Virus Challenge is a RedTeam Subnet evaluation service for miner-supplied bot submissions. It builds a submitted miner image, runs it through the configured bot checks, and returns scoring feedback.
 
-Canonical product docs: <https://docs.theredteam.io/latest/challenges/bot-virus-challenge>.
+Canonical product docs: <https://docs.theredteam.io/latest/challenges/bot_virus/>.
 
 ## Components
 
